@@ -1,0 +1,8 @@
+model: doctr
+version: "0.8.1"
+mode: page
+det_arch: db_resnet50
+reco_arch: crnn_mobilenet_v3_small
+preprocessing_name: clahe_deskew
+preprocessing: [clahe, deskew]
+seed: 42
