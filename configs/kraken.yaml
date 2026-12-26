@@ -1,0 +1,7 @@
+model: kraken
+version: "5.2.0"
+mode: line
+model_path: null          # путь к исторической HTR-модели
+preprocessing_name: clahe_deskew
+preprocessing: [clahe, deskew]
+seed: 42
