@@ -1,0 +1,10 @@
+model: tesseract
+version: "5.3.4"
+mode: page
+lang: "rus+eng"
+psm: 3
+oem: 3
+preprocessing_name: clahe_deskew
+preprocessing: [clahe, deskew]
+seed: 42
+device: cpu
