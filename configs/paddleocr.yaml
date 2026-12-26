@@ -1,0 +1,13 @@
+model: paddleocr
+version: "2.7.3"
+mode: page
+lang: ru
+det_thresh: 0.20
+rec_thresh: 0.65
+max_side: 2400
+use_angle_cls: true
+max_text_length: 25
+preprocessing_name: clahe_deskew
+preprocessing: [clahe, deskew]
+seed: 42
+device: cuda:0
