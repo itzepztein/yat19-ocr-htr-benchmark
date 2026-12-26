@@ -1,0 +1,8 @@
+model: surya
+version: "0.4.14"
+mode: page
+langs: [ru, en]
+preprocessing_name: clahe_deskew
+preprocessing: [clahe, deskew]
+seed: 42
+device: cuda
