@@ -1,0 +1,8 @@
+model: easyocr
+version: "1.7.1"
+mode: page
+langs: [ru, en]
+gpu: true
+preprocessing_name: clahe_deskew
+preprocessing: [clahe, deskew]
+seed: 42
