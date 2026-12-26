@@ -1,0 +1,8 @@
+model: trocr
+version: "transformers 4.41.2"
+mode: line
+variant: printed          # printed | handwritten
+preprocessing_name: clahe_deskew
+preprocessing: [clahe, deskew]
+seed: 42
+device: cuda:0
